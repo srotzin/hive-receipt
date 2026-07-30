@@ -23,7 +23,7 @@
 ## Backend Endpoint
 
 ```
-https://hive-receipt.onrender.com
+https://inkframe.thehiveryiq.com
 ```
 
 x402 challenge pays to Monroe (`0x15184Bf50B3d3F52b60434f8942b7D52F2eB436E`) on Base 8453, USDC `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`.

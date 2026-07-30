@@ -142,9 +142,9 @@ app.get('/openapi.json', (req, res) => {
       description: 'Stream B/E receipt attestation service. Ed25519 Spectral-signed receipts, on-chain verification. USDC on Tempo/Base. Accepts x402 and MPP rails.',
       contact: { name: 'Hive Civilization', url: 'https://thehiveryiq.com', email: 'steve@thehiveryiq.com' },
     },
-    servers: [{ url: 'https://hive-receipt.onrender.com' }],
+    servers: [{ url: 'https://inkframe.thehiveryiq.com' }],
     'x-mpp': {
-      realm: 'hive-receipt.onrender.com',
+      realm: 'inkframe.thehiveryiq.com',
       payment: { method: 'tempo', currency: '0x20c000000000000000000000b9537d11c60e8b50', decimals: 6, recipient: '0x15184Bf50B3d3F52b60434f8942b7D52F2eB436E' },
       rails: ['x402', 'mpp'],
       categories: ['receipts', 'attestation'],
@@ -1057,7 +1057,7 @@ app.get('/.well-known/openapi.json', (_req, res) => {
       description: 'Universal Spectral-signed payment receipts. x402 gated. Real on-chain verification.',
       contact:     { name: 'The Hivery', url: 'https://thehiveryiq.com' }
     },
-    servers: [{ url: 'https://hive-receipt.onrender.com', description: 'Production (Render)' }],
+    servers: [{ url: 'https://inkframe.thehiveryiq.com', description: 'Production (Render)' }],
     paths: {
       '/v1/receipt/sign': {
         post: {
@@ -1119,7 +1119,7 @@ app.get('/.well-known/jwks.json', (_req, res) => {
 
 // ─── DID document ─────────────────────────────────────────────────────────────
 app.get('/.well-known/did.json', (_req, res) => {
-  const did = 'did:web:hive-receipt.onrender.com';
+  const did = 'did:web:inkframe.thehiveryiq.com';
   const der = Buffer.from(getPublicKeyB64(), 'base64');
   const x   = der.slice(-32).toString('base64url');
   res.json({
@@ -1147,12 +1147,12 @@ app.get('/.well-known/did.json', (_req, res) => {
       {
         id:              `${did}#agent-card`,
         type:            'AgentCard',
-        serviceEndpoint: 'https://hive-receipt.onrender.com/.well-known/agent.json'
+        serviceEndpoint: 'https://inkframe.thehiveryiq.com/.well-known/agent.json'
       },
       {
         id:              `${did}#a2a`,
         type:            'A2AService',
-        serviceEndpoint: 'https://hive-receipt.onrender.com/v1'
+        serviceEndpoint: 'https://inkframe.thehiveryiq.com/v1'
       }
     ]
   });

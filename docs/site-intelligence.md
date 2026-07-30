@@ -4,7 +4,7 @@ Deterministic, explainable owner analytics over the `clarity_hits` telemetry
 store. No external LLM. Never fabricates a narrative when data is insufficient.
 Every claim is traceable to supporting events.
 
-Base URL (production): `https://hive-receipt.onrender.com`
+Base URL (production): `https://inkframe.thehiveryiq.com`
 
 ---
 
@@ -171,7 +171,7 @@ Example beacon:
 ```html
 <script>
   navigator.sendBeacon(
-    'https://hive-receipt.onrender.com/ping/clarity?p=' +
+    'https://inkframe.thehiveryiq.com/ping/clarity?p=' +
     encodeURIComponent(location.pathname) +
     '&sid=' + (sessionStorage.hiveSid ||= crypto.randomUUID())
   );
